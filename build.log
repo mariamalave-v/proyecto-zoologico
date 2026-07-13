@@ -1,0 +1,11 @@
+  Determinando los proyectos que se van a restaurar...
+  Todos los proyectos están actualizados para la restauración.
+C:\Users\María Alejandra\OneDrive\Documentos\proyecto-zoologico\Models\AuthDtos.cs(25,1): error CS1022: Se esperaba una definición de tipo o espacio de nombres, o el fin del archivo [C:\Users\María Alejandra\OneDrive\Documentos\proyecto-zoologico\proyecto-zoologico.csproj]
+
+ERROR al compilar.
+
+C:\Users\María Alejandra\OneDrive\Documentos\proyecto-zoologico\Models\AuthDtos.cs(25,1): error CS1022: Se esperaba una definición de tipo o espacio de nombres, o el fin del archivo [C:\Users\María Alejandra\OneDrive\Documentos\proyecto-zoologico\proyecto-zoologico.csproj]
+    0 Advertencia(s)
+    1 Errores
+
+Tiempo transcurrido 00:00:02.78
